@@ -74,10 +74,10 @@ I'm **Ali Hafez (علي حافظ)** — a **Full-Stack Developer** and final-yea
       <p>TikTok iOS runtime module and distribution channel verified across 140+ native ABI selectors.</p>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/ali-hafod/znd">ZND Platform</a></strong><br />
+      <strong><a href="https://k2s2.com">K2S2 &amp; ZND Web Platforms</a></strong><br />
       <img src="https://img.shields.io/badge/Full--Stack-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="Full-Stack TypeScript" />
-      <img src="https://img.shields.io/badge/RTL-Arabic%20%2F%20English-161B22?style=flat-square" alt="RTL Arabic / English" />
-      <p>Arabic-first digital software marketplace built with React 18, Express, Drizzle ORM, and Tailwind CSS, featuring verified auth, encrypted license vault, and live admin analytics.</p>
+      <img src="https://img.shields.io/badge/Source-Private-161B22?style=flat-square" alt="Private Source" />
+      <p>Arabic-first (RTL) digital software marketplaces and subscriber platforms built with React 18, Express, PostgreSQL / Drizzle ORM, encrypted license vaults, and live admin analytics.</p>
     </td>
   </tr>
 </table>
